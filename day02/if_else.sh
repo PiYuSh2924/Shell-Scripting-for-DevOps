@@ -2,7 +2,7 @@
 
 # This is a single line comment
 
-<< comment
+: <<comment
 This is how 
 we write a multiline comment.
 Comments are not executed.
@@ -19,7 +19,7 @@ read username
 echo "Hello $username ✌️, are you having fun learning shell scripting?"
 
 
-<<comment
+: <<comment
 Now we will learn about if else conditions
 comment
 
